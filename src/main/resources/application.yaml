@@ -1,0 +1,15 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: fast-reckless-bank
+
+logging:
+  level:
+    com.reckless.bank: INFO
+
+# Bank-specific config - kept out of code so it's tunable without recompiling
+bank:
+  transfer-history:
+    max-size: 50
